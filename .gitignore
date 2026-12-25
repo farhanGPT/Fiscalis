@@ -1,0 +1,19 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+out/
+
+# Local settings and generated exports
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pfx
+*.pdf
+*.zip
+*.sql.bak
+hs_err_pid*
